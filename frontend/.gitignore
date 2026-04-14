@@ -1,0 +1,5 @@
+.env.local
+.env.development.example
+node_modules/
+dist/
+build/
